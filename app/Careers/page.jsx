@@ -1,3 +1,4 @@
+'use client';
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
@@ -6,8 +7,8 @@ import { Textarea } from "@/components/ui/textarea";
 import { Upload, Send, Briefcase } from "lucide-react";
 import { toast } from "sonner";
 import { base44 } from "@/api/base44Client";
-import Navbar from "../components/landing/Navbar";
-import Footer from "../components/landing/Footer";
+import Navbar from "@/components/landing/Navbar";
+import Footer from "@/components/landing/Footer";
 
 export default function Careers() {
   const [form, setForm] = useState({
@@ -105,7 +106,7 @@ export default function Careers() {
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-space tracking-tight mb-6">
               Build Your Career at{" "}
               <span className="bg-gradient-to-r from-blue-600 to-blue-500 bg-clip-text text-transparent">
-                DevSpace
+                Dev's Space Pvt LLp
               </span>
             </h1>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
@@ -138,7 +139,7 @@ export default function Careers() {
                     placeholder="John Doe"
                     value={form.fullName}
                     onChange={(e) => setForm({ ...form, fullName: e.target.value })}
-                    className="h-12 bg-gray-50 border-gray-200 focus:border-blue-500 focus:bg-white"
+                    className="h-12 bg-gray-50 border-gray-200 focus:border-blue-500 focus:bg-white text-gray-900"
                   />
                 </div>
                 <div>
@@ -150,7 +151,7 @@ export default function Careers() {
                     placeholder="john@example.com"
                     value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
-                    className="h-12 bg-gray-50 border-gray-200 focus:border-blue-500 focus:bg-white"
+                    className="h-12 bg-gray-50 border-gray-200 focus:border-blue-500 focus:bg-white text-gray-900"
                   />
                 </div>
               </div>
@@ -165,7 +166,7 @@ export default function Careers() {
                     placeholder="+91 99999 99999"
                     value={form.phone}
                     onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                    className="h-12 bg-gray-50 border-gray-200 focus:border-blue-500 focus:bg-white"
+                    className="h-12 bg-gray-50 border-gray-200 focus:border-blue-500 focus:bg-white text-gray-900"
                   />
                 </div>
                 <div>
@@ -176,7 +177,7 @@ export default function Careers() {
                     placeholder="e.g., Full Stack Developer"
                     value={form.position}
                     onChange={(e) => setForm({ ...form, position: e.target.value })}
-                    className="h-12 bg-gray-50 border-gray-200 focus:border-blue-500 focus:bg-white"
+                    className="h-12 bg-gray-50 border-gray-200 focus:border-blue-500 focus:bg-white text-gray-900"
                   />
                 </div>
               </div>
@@ -187,7 +188,7 @@ export default function Careers() {
                   placeholder="e.g., 3 years"
                   value={form.experience}
                   onChange={(e) => setForm({ ...form, experience: e.target.value })}
-                  className="h-12 bg-gray-50 border-gray-200 focus:border-blue-500 focus:bg-white"
+                  className="h-12 bg-gray-50 border-gray-200 focus:border-blue-500 focus:bg-white text-gray-900"
                 />
               </div>
 
@@ -222,7 +223,7 @@ export default function Careers() {
                   placeholder="Tell us why you'd be a great fit for this role..."
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
-                  className="min-h-[150px] bg-gray-50 border-gray-200 focus:border-blue-500 focus:bg-white resize-none"
+                  className="min-h-[150px] bg-gray-50 border-gray-200 focus:border-blue-500 focus:bg-white resize-none text-gray-900"
                 />
               </div>
 

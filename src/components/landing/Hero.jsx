@@ -46,7 +46,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="mt-8 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed"
           >
-            From AI-powered applications to stunning web designs —Dev's Space PVT.LTD. transforms your ideas into powerful digital products that drive growth.
+            The Ultimate IT Solution: From AI-powered applications to stunning web designs — Dev's Space (Devs Space) PVT.LTD. transforms your ideas into powerful digital products that drive growth.
           </motion.p>
 
           <motion.div

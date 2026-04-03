@@ -83,10 +83,10 @@ export default function Services() {
         >
           <span className="text-sm font-medium text-teal-600 tracking-widest uppercase">What We Do</span>
           <h2 className="mt-4 text-4xl md:text-5xl lg:text-6xl font-bold font-space tracking-tight">
-            Our <span className="bg-gradient-to-r from-teal-600 to-teal-400 bg-clip-text text-transparent">Services</span>
+            Our Premium <span className="bg-gradient-to-r from-teal-600 to-teal-400 bg-clip-text text-transparent">IT Solutions</span>
           </h2>
           <p className="mt-6 text-lg text-muted-foreground max-w-2xl mx-auto">
-            Comprehensive digital solutions tailored to transform your business and accelerate growth in the modern digital landscape.
+            Comprehensive IT solutions tailored to transform your business and accelerate growth in the modern digital landscape.
           </p>
         </motion.div>
 

@@ -1,15 +1,15 @@
+'use client';
 import React from "react";
 import { motion } from "framer-motion";
 import { FileText } from "lucide-react";
-import Navbar from "../components/landing/Navbar";
-import Footer from "../components/landing/Footer";
+import Navbar from "@/components/landing/Navbar";
+import Footer from "@/components/landing/Footer";
 
 export default function Terms() {
   return (
     <div className="min-h-screen bg-white">
       <Navbar />
 
-      {/* Content */}
       <section className="py-20">
         <div className="max-w-4xl mx-auto px-6">
           <motion.div
@@ -32,14 +32,14 @@ export default function Terms() {
               <section className="mb-8">
                 <h2 className="text-2xl font-bold font-space mb-4 text-gray-900">1. Acceptance of Terms</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  By accessing and using DevSpace's services, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service.
+                  By accessing and using Dev's Space Pvt LLp's services, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service.
                 </p>
               </section>
 
               <section className="mb-8">
                 <h2 className="text-2xl font-bold font-space mb-4 text-gray-900">2. Services Description</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  DevSpace provides web development, mobile app development, AI solutions, design services, and digital marketing services. We reserve the right to modify, suspend, or discontinue any aspect of our services at any time without prior notice.
+                  Dev's Space Pvt LLp provides web development, mobile app development, AI solutions, design services, and digital marketing services. We reserve the right to modify, suspend, or discontinue any aspect of our services at any time without prior notice.
                 </p>
               </section>
 
@@ -58,7 +58,7 @@ export default function Terms() {
               <section className="mb-8">
                 <h2 className="text-2xl font-bold font-space mb-4 text-gray-900">4. Intellectual Property</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  Upon full payment, all intellectual property rights for the delivered work will be transferred to the client, unless otherwise specified in the project agreement. DevSpace retains the right to showcase completed projects in our portfolio.
+                  Upon full payment, all intellectual property rights for the delivered work will be transferred to the client, unless otherwise specified in the project agreement. Dev's Space Pvt LLp retains the right to showcase completed projects in our portfolio.
                 </p>
               </section>
 
@@ -72,14 +72,14 @@ export default function Terms() {
               <section className="mb-8">
                 <h2 className="text-2xl font-bold font-space mb-4 text-gray-900">6. Confidentiality</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  DevSpace agrees to keep all client information confidential and will not disclose any proprietary information to third parties without written consent, except as required by law.
+                  Dev's Space Pvt LLp agrees to keep all client information confidential and will not disclose any proprietary information to third parties without written consent, except as required by law.
                 </p>
               </section>
 
               <section className="mb-8">
                 <h2 className="text-2xl font-bold font-space mb-4 text-gray-900">7. Limitation of Liability</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  DevSpace shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from the use or inability to use our services.
+                  Dev's Space Pvt LLp shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from the use or inability to use our services.
                 </p>
               </section>
 
@@ -103,7 +103,7 @@ export default function Terms() {
                   For any questions regarding these terms and conditions, please contact us at:
                 </p>
                 <div className="mt-4 p-6 bg-blue-50 rounded-lg border border-blue-200">
-                  <p className="text-gray-700 font-medium">DevSpace</p>
+                  <p className="text-gray-700 font-medium">Dev's Space Pvt LLp</p>
                   <p className="text-gray-700">393 Pragti IT World, Yogi Chowk</p>
                   <p className="text-gray-700">Nana Varachha, Surat</p>
                   <p className="text-gray-700 mt-2">Email: hello@devspace.com</p>

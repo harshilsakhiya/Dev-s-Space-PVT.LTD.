@@ -1,42 +1,45 @@
+'use client';
 import React, { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Link, useNavigate, useLocation } from "react-router-dom";
+import { useRouter, usePathname } from "next/navigation";
+import Link from "next/link";
 
 const navLinks = [
-  { label: "Home", href: "/Home#home" },
-  { label: "Services", href: "/Home#services" },
-  { label: "About", href: "/Home#about" },
+  { label: "Home", href: "/#home" },
+  { label: "Services", href: "/#services" },
+  { label: "About", href: "/#about" },
 
-  { label: "Portfolio", href: "/Home#portfolio" },
-  { label: "Testimonials", href: "/Home#testimonials" },
-  { label: "Contact", href: "/Home#contact" },
+  { label: "Portfolio", href: "/#portfolio" },
+  { label: "Testimonials", href: "/#testimonials" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const navigate = useNavigate();
-  const location = useLocation();
+  const router = useRouter();
+  const pathname = usePathname();
 
   const handleNavClick = (e, href) => {
     e.preventDefault();
     setMobileOpen(false);
     if (href.includes("#")) {
       const [path, hash] = href.split("#");
+      const targetPath = path === "" ? "/" : path;
       const scrollToSection = () => {
         const el = document.getElementById(hash);
         if (el) el.scrollIntoView({ behavior: "smooth" });
       };
-      if (location.pathname === path || location.pathname === "/") {
+      if (pathname === targetPath || (pathname === "/" && targetPath === "/")) {
         scrollToSection();
       } else {
-        navigate(path);
+        router.push(targetPath);
         setTimeout(scrollToSection, 300);
       }
     } else {
-      navigate(href);
+      router.push(href);
     }
   };
 

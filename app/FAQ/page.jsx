@@ -1,13 +1,14 @@
+'use client';
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { HelpCircle, Plus, Minus } from "lucide-react";
-import { Link } from "react-router-dom";
-import Navbar from "../components/landing/Navbar";
-import Footer from "../components/landing/Footer";
+import Link from "next/link";
+import Navbar from "@/components/landing/Navbar";
+import Footer from "@/components/landing/Footer";
 
 const faqs = [
   {
-    question: "What services doesDev's Space PVT.LTD. offer?",
+    question: "What services does Dev's Space Pvt LLp offer?",
     answer: "Dev's Space Pvt LLp offers comprehensive digital solutions including Fullstack Development, AI Development, Mobile App Development, Web Design, E-Commerce Solutions, SEO Optimization, UI/UX Design, Digital Marketing, and Video Production services."
   },
   {
@@ -67,7 +68,6 @@ export default function FAQ() {
     <div className="min-h-screen bg-white">
       <Navbar />
 
-      {/* Content */}
       <section className="py-20">
         <div className="max-w-4xl mx-auto px-6">
           <motion.div
@@ -129,7 +129,7 @@ export default function FAQ() {
               <h3 className="text-xl font-bold font-space mb-2">Still have questions?</h3>
               <p className="text-gray-600 mb-4">Can't find the answer you're looking for? Feel free to reach out to us.</p>
               <Link
-                to="/Home#contact"
+                href="/#contact"
                 className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-600 to-blue-500 text-white rounded-xl hover:opacity-90 transition-opacity font-medium"
               >
                 Contact Us

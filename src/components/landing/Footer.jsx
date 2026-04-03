@@ -1,48 +1,50 @@
+'use client';
 import React from "react";
 import { Linkedin, Instagram } from "lucide-react";
-import { useNavigate, useLocation } from "react-router-dom";
+import { useRouter, usePathname } from "next/navigation";
 
 const footerLinks = {
   Services: [
-    { label: "Fullstack Development", href: "/Home#services" },
-    { label: "AI Development", href: "/Home#services" },
-    { label: "Web Design", href: "/Home#services" },
-    { label: "E-Commerce", href: "/Home#services" },
-    { label: "SEO", href: "/Home#services" },
-    { label: "Digital Marketing", href: "/Home#services" }
+    { label: "Fullstack Development", href: "/#services" },
+    { label: "AI Development", href: "/#services" },
+    { label: "Web Design", href: "/#services" },
+    { label: "E-Commerce", href: "/#services" },
+    { label: "SEO", href: "/#services" },
+    { label: "Digital Marketing", href: "/#services" }
   ],
   Company: [
-    { label: "About Us", href: "/Home#about" },
+    { label: "About Us", href: "/#about" },
 
   ],
   Support: [
-    { label: "Contact Us", href: "/Home#contact" },
+    { label: "Contact Us", href: "/#contact" },
     { label: "FAQ", href: "/FAQ" },
     { label: "Privacy Policy", href: "/Privacy" }
   ],
 };
 
 export default function Footer() {
-  const navigate = useNavigate();
-  const location = useLocation();
+  const router = useRouter();
+  const pathname = usePathname();
 
   const handleNavClick = (e, href) => {
     if (href === "#") return;
     e.preventDefault();
     if (href.includes("#")) {
       const [path, hash] = href.split("#");
+      const targetPath = path === "" ? "/" : path;
       const scrollToSection = () => {
         const el = document.getElementById(hash);
         if (el) el.scrollIntoView({ behavior: "smooth" });
       };
-      if (location.pathname === path || location.pathname === "/") {
+      if (pathname === targetPath || (pathname === "/" && targetPath === "/")) {
         scrollToSection();
       } else {
-        navigate(path);
+        router.push(targetPath);
         setTimeout(scrollToSection, 300);
       }
     } else {
-      navigate(href);
+      router.push(href);
     }
   };
 

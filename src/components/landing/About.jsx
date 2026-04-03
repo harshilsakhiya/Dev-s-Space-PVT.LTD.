@@ -24,16 +24,16 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <span className="text-sm font-medium text-teal-600 tracking-widest uppercase">AboutDev's Space PVT.LTD.</span>
+            <span className="text-sm font-medium text-teal-600 tracking-widest uppercase">About Dev's Space (Devs Space) PVT.LTD.</span>
             <h2 className="mt-4 text-4xl md:text-5xl font-bold font-space tracking-tight leading-tight">
-              Crafting the Future of{" "}
+              Your Premier{" "}
               <span className="bg-gradient-to-r from-teal-600 to-teal-400 bg-clip-text text-transparent">
-                Digital Innovation
+                IT Solution Partners
               </span>
             </h2>
             <p className="mt-6 text-muted-foreground text-lg leading-relaxed">
-             Dev's Space PVT.LTD. is a cutting-edge software company dedicated to building transformative digital products. 
-              We blend creativity with technology to deliver solutions that not only meet expectations but exceed them.
+             Dev's Space (Devs Space) PVT.LTD. is a cutting-edge IT solution provider dedicated to building transformative digital products. 
+              We blend creativity with advanced technology to deliver IT solutions that not only meet expectations but exceed them.
             </p>
             <p className="mt-4 text-muted-foreground leading-relaxed">
               From startups to enterprises, we partner with businesses worldwide to create impactful web applications, 

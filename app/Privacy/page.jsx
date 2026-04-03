@@ -1,15 +1,15 @@
+'use client';
 import React from "react";
 import { motion } from "framer-motion";
 import { Shield } from "lucide-react";
-import Navbar from "../components/landing/Navbar";
-import Footer from "../components/landing/Footer";
+import Navbar from "@/components/landing/Navbar";
+import Footer from "@/components/landing/Footer";
 
 export default function Privacy() {
   return (
     <div className="min-h-screen bg-white">
       <Navbar />
 
-      {/* Content */}
       <section className="py-20">
         <div className="max-w-4xl mx-auto px-6">
           <motion.div
@@ -68,7 +68,7 @@ export default function Privacy() {
                   <li>With your consent or at your direction</li>
                   <li>With service providers who perform services on our behalf</li>
                   <li>To comply with laws, regulations, or legal processes</li>
-                  <li>To protect the rights, property, and safety of DevSpace, our users, or others</li>
+                  <li>To protect the rights, property, and safety of Dev's Space Pvt LLp, our users, or others</li>
                   <li>In connection with a merger, acquisition, or sale of assets</li>
                 </ul>
               </section>
@@ -135,7 +135,7 @@ export default function Privacy() {
                   If you have any questions about this Privacy Policy, please contact us:
                 </p>
                 <div className="p-6 bg-blue-50 rounded-lg border border-blue-200">
-                  <p className="text-gray-700 font-medium">DevSpace</p>
+                  <p className="text-gray-700 font-medium">Dev's Space Pvt LLp</p>
                   <p className="text-gray-700">393 Pragti IT World, Yogi Chowk</p>
                   <p className="text-gray-700">Nana Varachha, Surat</p>
                   <p className="text-gray-700 mt-2">Email: hello@devspace.com</p>
